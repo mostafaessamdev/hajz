@@ -169,10 +169,10 @@ function renderKpis(){
     <div class="kpi"><span>الإشغال</span><b style="color:var(--accent)">${n} من ${total}</b></div>
     <div class="kpi"><span>عربون محصّل</span><b>${money(dep)}</b></div>
     <div class="kpi"><span>خانات متاحة</span><b style="color:var(--ok)">${total-n}</b></div>`;
-  $('#day').textContent='اليوم '+localISO(0);
+  $('#day').innerHTML='اليوم <span dir="ltr" style="unicode-bidi:isolate">'+localISO(0)+'</span>';
 }
 function renderGrid(){
-  let h='<div class="gh"></div>'+SLOTS.map(s=>`<div class="gh">${s}</div>`).join('');
+  let h='<div class="gh"></div>'+SLOTS.map(s=>`<div class="gh"><span dir="ltr" style="unicode-bidi:isolate">${s}</span></div>`).join('');
   HALLS.forEach((hall,hi)=>{
     h+=`<div class="rh">${hall}</div>`;
     SLOTS.forEach((s,si)=>{
